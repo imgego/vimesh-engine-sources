@@ -1,4 +1,4 @@
-/* ScanCraft: cusolver64_11.dll yerine boş kitaplık. Model motoru bu CUDA kitaplığını çağırmaz; işlevler 1 (başlatılamadı) döndürür. */
+/* ViMesh: cusolver64_11.dll yerine boş kitaplık. Model motoru bu CUDA kitaplığını çağırmaz; işlevler 1 (başlatılamadı) döndürür. */
 #include <stdint.h>
 __declspec(dllexport) void *cusolverDnCreate(void) { return (void *)(intptr_t)1; }
 __declspec(dllexport) void *cusolverDnDestroy(void) { return (void *)(intptr_t)1; }

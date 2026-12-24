@@ -1,4 +1,4 @@
-/* ScanCraft: cublas64_12.dll yerine boş kitaplık. Model motoru bu CUDA kitaplığını çağırmaz; işlevler 1 (başlatılamadı) döndürür. */
+/* ViMesh: cublas64_12.dll yerine boş kitaplık. Model motoru bu CUDA kitaplığını çağırmaz; işlevler 1 (başlatılamadı) döndürür. */
 #include <stdint.h>
 __declspec(dllexport) void *cublasCreate_v2(void) { return (void *)(intptr_t)1; }
 __declspec(dllexport) void *cublasDaxpy_v2(void) { return (void *)(intptr_t)1; }

@@ -1,4 +1,4 @@
-/* ScanCraft: libde265.dll yerine boş kitaplık. Model motoru video kodeklerini kullanmaz; bu işlevler hiçbir şey yapmaz. */
+/* ViMesh: libde265.dll yerine boş kitaplık. Model motoru video kodeklerini kullanmaz; bu işlevler hiçbir şey yapmaz. */
 #include <stdint.h>
 __declspec(dllexport) void *de265_decode(void) { return (void *)(intptr_t)-1; }
 __declspec(dllexport) void *de265_flush_data(void) { return (void *)(intptr_t)-1; }

@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(scancraft_engine_stubs C)
+project(vimesh_engine_stubs C)
 set(CMAKE_MSVC_RUNTIME_LIBRARY MultiThreaded)
 add_library(stub0 SHARED stub0.c)
 set_target_properties(stub0 PROPERTIES PREFIX "" OUTPUT_NAME "avcodec-63" RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/out" RUNTIME_OUTPUT_DIRECTORY_RELEASE "${CMAKE_BINARY_DIR}/out")

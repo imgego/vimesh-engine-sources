@@ -1,4 +1,4 @@
-/* ScanCraft: avcodec-63.dll yerine boş kitaplık. Model motoru video kodeklerini kullanmaz; bu işlevler hiçbir şey yapmaz. */
+/* ViMesh: avcodec-63.dll yerine boş kitaplık. Model motoru video kodeklerini kullanmaz; bu işlevler hiçbir şey yapmaz. */
 #include <stdint.h>
 __declspec(dllexport) void *av_packet_alloc(void) { return 0; }
 __declspec(dllexport) void *av_packet_free(void) { return 0; }

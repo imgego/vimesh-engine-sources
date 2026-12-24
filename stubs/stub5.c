@@ -1,4 +1,4 @@
-/* ScanCraft: cusparse64_12.dll yerine boş kitaplık. Model motoru bu CUDA kitaplığını çağırmaz; işlevler 1 (başlatılamadı) döndürür. */
+/* ViMesh: cusparse64_12.dll yerine boş kitaplık. Model motoru bu CUDA kitaplığını çağırmaz; işlevler 1 (başlatılamadı) döndürür. */
 #include <stdint.h>
 __declspec(dllexport) void *cusparseCreate(void) { return (void *)(intptr_t)1; }
 __declspec(dllexport) void *cusparseCreateCsr(void) { return (void *)(intptr_t)1; }

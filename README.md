@@ -1,6 +1,6 @@
-# ScanCraft model engine — corresponding source
+# ViMesh model engine — corresponding source
 
-ScanCraft for Windows includes a model engine: the open-source tools COLMAP and OpenMVS with their libraries,
+ViMesh for Windows includes a model engine: the open-source tools COLMAP and OpenMVS with their libraries,
 run as separate programs. The engine files are unmodified prebuilt packages from [conda-forge](https://conda-forge.org).
 This repository provides, for each package, its license, its conda-forge build recipe with all patches, and
 the exact upstream source archive of every copyleft-licensed package (GPL, LGPL, AGPL, MPL) and of the
@@ -13,7 +13,7 @@ Engine release: **`windows-cuda-cc0b61dfa96e`** — source archives are attached
 - `stubs/` — source of the empty placeholder libraries (see below)
 
 **Not included:** the video codec libraries FFmpeg, x264, x265 and libde265. The engine reads photos only; the
-libraries that link to these codecs load empty placeholder libraries written for ScanCraft instead (`stubs/`),
+libraries that link to these codecs load empty placeholder libraries written for ViMesh instead (`stubs/`),
 which contain no codec code. The NVIDIA cuBLAS, cuSOLVER and cuSPARSE libraries are not included either: the
 engine does not call them, and empty placeholders that report "not initialized" take their file names.
 
